@@ -8,7 +8,7 @@
   <a href="#one-south-facing-window-two-workplane-patches">Maps</a> ·
   <a href="#research-progress-and-collaboration">Progress</a> ·
   <a href="data/workplane.csv">Sample CSV</a> ·
-  <a href="TEAM.md#english">Team</a>
+  <a href="TEAM.md">Team</a>
 </p>
 
 Imagine two south-facing bedrooms with the same floor plan and window, facing the same neighbouring building from different floors. At which hours of the year does that building block sunlight in each room? Does the difference in daylight stay near the window or reach the back of the room? Answering these questions calls for **an hour-by-hour map of how much daylight reaches each part of the room**.
@@ -39,14 +39,14 @@ We incorporate room and window geometry, sun position and indoor reflections int
 
 ## Research progress and collaboration
 
-| Study setting | Research question | Progress (December 2026) |
-| --- | --- | --- |
-| **Single-storey bedrooms** | How do room width, depth and south-window size affect daylight? | We established the annual simulation and prediction workflow on 130 models and evaluated it on rooms held out from training and model selection. |
-| **Floor plans and storey heights** | How does daylight change when the plan stays fixed and the storey height varies? | The 142 floor-plan families at four heights give 568 combinations, including the original 130 models. Annual simulations and independent spot checks are complete. |
-| **Floor level and neighbours** | How do an open view, an opposite building and an offset building affect the same room type across floors? | Building geometry is complete. This stage covers annual simulation and independent spot checks. |
-| **Other residential spaces** | How do orientation, floor plan, window type and features next to the window affect daylight in spaces such as living rooms and kitchens? | Representative scenes have been modelled and their geometry checked. |
+| Scenario | Study setting | Research question | Progress (December 2026) |
+| --- | --- | --- | --- |
+| [Scenario 1](docs/scenarios/01-south-bedroom.md) | **Single-storey bedrooms** | How do room width, depth and south-window size affect daylight? | We established the annual simulation and prediction workflow on 130 models and evaluated it on rooms held out from training and model selection. |
+| [Scenario 2](docs/scenarios/02-storey-height.md) | **Floor plans and storey heights** | How does daylight change when the plan stays fixed and the storey height varies? | The 142 floor-plan families at four heights give 568 combinations, including the original 130 models. Annual simulations and independent spot checks are complete. |
+| [Scenario 3](docs/scenarios/03-floors-and-neighbours.md) | **Floor level and neighbours** | How do an open view, an opposite building and an offset building affect the same room type across floors? | Building geometry is complete. This stage covers annual simulation and independent spot checks. |
+| [Scenario 4](docs/scenarios/04-room-and-window-types.md) | **Other residential spaces** | How do orientation, floor plan, window type and features next to the window affect daylight in spaces such as living rooms and kitchens? | Representative scenes have been modelled and their geometry checked. |
 
-[Explore representative scenes from the four study settings](docs/SCENARIOS.md#english) · [See the sources used to model rooms, window openings and building spacing](docs/MODELLING_REFERENCES.md#english)
+[Sources for room dimensions, window openings and building spacing](docs/MODELLING_REFERENCES.md)
 
 We welcome enquiries from anyone interested in collaborating on this project. Please contact Tong Si at [st416@seu.edu.cn](mailto:st416@seu.edu.cn).
 
@@ -67,3 +67,15 @@ python scripts/plot_daylight.py
 The script generates both figures and a wide-format share image from the same CSV. To check the room mean, multiply each cell’s illuminance by its area, sum the products and divide by the total workplane area. At 12:30 the area is **10.20 m²** and the mean is **8,502.04 lx**.
 
 </details>
+
+## Research team and institutions
+
+[Professor Qiao Wang’s group at Southeast University](TEAM.md) · Data Science and Data Engineering Laboratory · [Jiangsu Engineering Research Center for Intelligent Urban Design Science](https://www.seu.edu.cn/28454/list.htm)
+
+<p>
+  <a href="https://www.seu.edu.cn/2023/0527/c47321a446813/page.htm"><img src="figures/affiliations/southeast-university.png" width="80" height="80" alt="Southeast University emblem"></a>
+  &nbsp;&nbsp;
+  <a href="https://radio.seu.edu.cn/2020/0403/c1588a322951/page.htm"><img src="figures/affiliations/school-of-information.png" width="80" height="80" alt="School of Information Science and Engineering emblem"></a>
+</p>
+
+[Southeast University emblem](https://www.seu.edu.cn/2023/0527/c47321a446813/page.htm) · [School of Information Science and Engineering emblem](https://radio.seu.edu.cn/2020/0403/c1588a322951/page.htm)
