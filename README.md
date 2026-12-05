@@ -71,11 +71,3 @@ The script generates both figures and a wide-format share image from the same CS
 ## Research team and institutions
 
 [Professor Qiao Wang’s group at Southeast University](TEAM.md) · Data Science and Data Engineering Laboratory · [Jiangsu Engineering Research Center for Intelligent Urban Design Science](https://www.seu.edu.cn/28454/list.htm)
-
-<p>
-  <a href="https://www.seu.edu.cn/2023/0527/c47321a446813/page.htm"><img src="figures/affiliations/southeast-university.png" width="80" height="80" alt="Southeast University emblem"></a>
-  &nbsp;&nbsp;
-  <a href="https://radio.seu.edu.cn/2020/0403/c1588a322951/page.htm"><img src="figures/affiliations/school-of-information.png" width="80" height="80" alt="School of Information Science and Engineering emblem"></a>
-</p>
-
-[Southeast University emblem](https://www.seu.edu.cn/2023/0527/c47321a446813/page.htm) · [School of Information Science and Engineering emblem](https://radio.seu.edu.cn/2020/0403/c1588a322951/page.htm)

@@ -71,11 +71,3 @@ python scripts/plot_daylight.py --lang zh-CN
 ## 研究团队与平台
 
 [东南大学王桥教授课题组](TEAM.zh-CN.md) · 数据科学与数据工程实验室 · [江苏省智能城市设计科学工程研究中心](https://www.seu.edu.cn/28454/list.htm)
-
-<p>
-  <a href="https://www.seu.edu.cn/2023/0527/c47321a446813/page.htm"><img src="figures/affiliations/southeast-university.png" width="80" height="80" alt="东南大学校标"></a>
-  &nbsp;&nbsp;
-  <a href="https://radio.seu.edu.cn/2020/0403/c1588a322951/page.htm"><img src="figures/affiliations/school-of-information.png" width="80" height="80" alt="东南大学信息科学与工程学院院徽"></a>
-</p>
-
-[东南大学校标](https://www.seu.edu.cn/2023/0527/c47321a446813/page.htm) · [信息科学与工程学院院徽](https://radio.seu.edu.cn/2020/0403/c1588a322951/page.htm)
