@@ -69,10 +69,10 @@ def main():
     fig = plt.figure(figsize=(11.4, 5.6), facecolor="white")
     grid = fig.add_gridspec(1, 3, left=0.065, right=0.985, bottom=0.25,
                             top=0.76, wspace=0.18)
-    fig.text(0.063, 0.92, "Daylight across a south-facing room",
-             color="#192f40", fontsize=23, weight="bold")
-    fig.text(0.065, 0.855, "Nanjing typical meteorological year  /  10 February  /  "
-             "Workplane 0.75 m above the floor", color="#354e5c", fontsize=11)
+    title = fig.text(0.063, 0.92, "Daylight across a south-facing room",
+                     color="#192f40", fontsize=23, weight="bold")
+    subtitle = fig.text(0.065, 0.855, "Nanjing typical meteorological year  /  10 February  /  "
+                        "Workplane 0.75 m above the floor", color="#354e5c", fontsize=11)
     # The limits enclose all values in the preview. A log scale shows detail
     # both in the back of the room and in the sunlit patch.
     norm = LogNorm(vmin=500, vmax=50000)
@@ -109,6 +109,11 @@ def main():
     dest = ROOT / "figures/workplane.png"
     dest.parent.mkdir(exist_ok=True)
     fig.savefig(dest, dpi=180, facecolor="white")
+    # Reuse the maps and colour scale for the 2:1 repository share image.
+    fig.set_size_inches(12.8, 6.4)
+    title.set_text("Where does daylight fall in a south-facing bedroom?")
+    subtitle.set_text("Radiance reference simulation  /  " + subtitle.get_text())
+    fig.savefig(dest.with_name("social-preview.png"), dpi=100, facecolor="white")
     plt.close(fig)
     plot_patch_comparison(data, dest.with_name("two_positions.png"))
 
