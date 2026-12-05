@@ -1,6 +1,15 @@
-# Predicting annual daylight in residential rooms with physics-informed AI
+<h1 align="center">
+  <img src="figures/daylight-icon.png" alt="A south-facing window and its sunlit patch" width="56" height="56"><br>
+  Predicting annual daylight in residential rooms with physics-informed AI
+</h1>
 
-[中文](README.zh-CN.md) · [Sample data](data/workplane.csv) · [Data card](DATA_CARD.md) · [Research team](TEAM.md#english)
+<p align="center">
+  <a href="README.zh-CN.md">中文</a> ·
+  <a href="#one-south-facing-window-two-workplane-patches">Maps</a> ·
+  <a href="#research-progress-and-collaboration">Progress</a> ·
+  <a href="data/workplane.csv">Sample CSV</a> ·
+  <a href="TEAM.md#english">Team</a>
+</p>
 
 Imagine two south-facing bedrooms with the same floor plan and window, facing the same neighbouring building from different floors. At which hours of the year does that building block sunlight in each room? Does the difference in daylight stay near the window or reach the back of the room? Answering these questions calls for **an hour-by-hour map of how much daylight reaches each part of the room**.
 
@@ -8,17 +17,17 @@ Our starting point is a set of parametric bedroom prototypes built in Rhino for 
 
 ## One south-facing window, two workplane patches
 
-**Radiance reference simulation · One room · Three times**
+**Radiance reference simulation** · 10 February in the Nanjing typical meteorological year · 3.00 m × 3.40 m bedroom prototype
 
-Start with a 3.00 m × 3.40 m bedroom prototype. We selected two half-metre squares on a horizontal plane at desk height. They sit on opposite sides of the window centreline, with both centres 0.75 m from the south wall. The plan marks their positions and shows the window opening in turquoise. The bars give the mean illuminance of each square at three times on 10 February in the Nanjing weather year.
+![Total workplane illuminance at 09:30, 12:30 and 15:30. The bright patch moves from the west side to the area in front of the south window, then to the east.](figures/workplane.png)
+
+*West is on the left and east on the right. The turquoise line marks the south window. Each cell shows mean total illuminance, with a common logarithmic colour scale across the three times.* [Download the share image](figures/social-preview.png)
+
+What would you see if you stayed in one place? We selected two half-metre squares at desk height, A in the west and B in the east. They sit on opposite sides of the window centreline, with both centres 0.75 m from the south wall. The plan marks their locations and the bars compare their mean illuminance.
 
 ![The western patch A and eastern patch B are symmetric about the window centreline. At 09:30 they receive 18,025 and 1,312 lx, respectively. At 15:30 they receive 1,389 and 16,694 lx.](figures/two_positions.png)
 
-**At 09:30 the western patch, A, receives about 14 times as much light as B. By 15:30 the eastern patch, B, receives about 12 times as much as A.** At midday the room mean reaches **8,502 lx**, yet A and B receive only **1,884 lx** and **2,630 lx**. Where is the brightest part of the room at that hour?
-
-![Three maps of total workplane illuminance. The bright patch is on the west side in the morning, in front of the south window at midday and on the east side in the afternoon.](figures/workplane.png)
-
-West is on the left and east on the right. At midday the brightest region lies directly in front of the south window, between the two sample patches. Each cell shows its mean total illuminance. All three maps use the same logarithmic colour scale. [Download the share image](figures/social-preview.png)
+> **The west side is brighter in the morning and the east side in the afternoon.** At 09:30, A receives about **14 times** as much light as B. By 15:30, B receives about **12 times** as much as A. At midday the room mean reaches **8,502 lx**. The brightest patch falls between A and B. Their respective means are **1,884 lx** and **2,630 lx**.
 
 ## How light transport enters the prediction
 
@@ -28,14 +37,12 @@ We incorporate room and window geometry, sun position and indoor reflections int
 
 ## Research progress and collaboration
 
-As of December 2026, the study covers the following stages.
-
-| Stage | Research question and progress |
-| --- | --- |
-| Single-storey, south-facing bedrooms | How do room width, depth and window size affect daylight? We established the annual simulation and prediction workflow using 130 room models and evaluated predictions in rooms held out from training and model selection. |
-| Floor plans and storey heights | How does daylight change when a floor plan is kept fixed and the storey height varies? The study covers 142 floor-plan families at four heights each, giving 568 combinations including the original 130 models. Annual simulations and independent spot checks are complete. |
-| Floor level and neighbouring buildings | How does daylight vary across floors with an open view, a building directly opposite or one offset to the side? Building geometry is complete. This stage is in annual simulation and independent spot checking. |
-| Future work | Extend the study to other residential spaces and examine the effects of different floor plans and window types. |
+| Study setting | Research question | Progress (December 2026) |
+| --- | --- | --- |
+| **Single-storey bedrooms** | How do room width, depth and south-window size affect daylight? | We established the annual simulation and prediction workflow on 130 models and evaluated it on rooms held out from training and model selection. |
+| **Floor plans and storey heights** | How does daylight change when the plan stays fixed and the storey height varies? | The 142 floor-plan families at four heights give 568 combinations, including the original 130 models. Annual simulations and independent spot checks are complete. |
+| **Floor level and neighbours** | How do an open view, an opposite building and an offset building affect the same room type across floors? | Building geometry is complete. This stage covers annual simulation and independent spot checks. |
+| **Other residential spaces** | How does daylight vary with room use, floor plan and window type? | Planned for a later study. |
 
 We welcome enquiries from anyone interested in collaborating on this project. Please contact Tong Si at [st416@seu.edu.cn](mailto:st416@seu.edu.cn).
 
