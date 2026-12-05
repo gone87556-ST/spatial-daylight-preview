@@ -17,6 +17,8 @@ Our starting point is a set of parametric bedroom prototypes built in Rhino for 
 
 ## One south-facing window, two workplane patches
 
+In Scenario 1, no neighbouring building shades the window, yet the sunlit patch moves across the same bedroom over the day. Scenario 3 then compares the same room layout on different floors when a neighbouring building casts shade.
+
 **Radiance reference simulation** · 10 February in the Nanjing typical meteorological year · 3.00 m × 3.40 m bedroom prototype
 
 ![Total workplane illuminance at 09:30, 12:30 and 15:30. The bright patch moves from the west side to the area in front of the south window, then to the east.](figures/workplane.png)
@@ -42,7 +44,9 @@ We incorporate room and window geometry, sun position and indoor reflections int
 | **Single-storey bedrooms** | How do room width, depth and south-window size affect daylight? | We established the annual simulation and prediction workflow on 130 models and evaluated it on rooms held out from training and model selection. |
 | **Floor plans and storey heights** | How does daylight change when the plan stays fixed and the storey height varies? | The 142 floor-plan families at four heights give 568 combinations, including the original 130 models. Annual simulations and independent spot checks are complete. |
 | **Floor level and neighbours** | How do an open view, an opposite building and an offset building affect the same room type across floors? | Building geometry is complete. This stage covers annual simulation and independent spot checks. |
-| **Other residential spaces** | How does daylight vary with room use, floor plan and window type? | Planned for a later study. |
+| **Other residential spaces** | How do orientation, floor plan, window type and features next to the window affect daylight in spaces such as living rooms and kitchens? | Representative scenes have been modelled and their geometry checked. |
+
+[Explore representative scenes from the four study settings](docs/SCENARIOS.md#english) · [See the sources used to model rooms, window openings and building spacing](docs/MODELLING_REFERENCES.md#english)
 
 We welcome enquiries from anyone interested in collaborating on this project. Please contact Tong Si at [st416@seu.edu.cn](mailto:st416@seu.edu.cn).
 
